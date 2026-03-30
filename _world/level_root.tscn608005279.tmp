@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://cjpcw1t1t536a"]
+
+[ext_resource type="Script" uid="uid://dkx7pi8tqlpw1" path="res://_world/level_root.gd" id="1_epgx4"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_epgx4"]
+size = Vector2(211.51685, 72.24863)
+
+[node name="LevelRoot" type="Node2D" unique_id=1229334164]
+script = ExtResource("1_epgx4")
+
+[node name="Environment" type="Node2D" parent="." unique_id=1352686304]
+
+[node name="SpawnPoints" type="Node2D" parent="Environment" unique_id=1232320023]
+
+[node name="PlayerSpawn" type="Marker2D" parent="Environment/SpawnPoints" unique_id=642466197]
+position = Vector2(566, 284)
+gizmo_extents = 0.0
+
+[node name="Actors" type="Node2D" parent="." unique_id=1538264578]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1829351413]
+position = Vector2(445, 358)
+shape = SubResource("RectangleShape2D_epgx4")

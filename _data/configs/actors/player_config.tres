@@ -1,0 +1,6 @@
+[gd_resource type="Resource" script_class="PlayerConfig" format=3 uid="uid://bi60lq3cmvyr1"]
+
+[ext_resource type="Script" uid="uid://btqav43apld5s" path="res://_data/configs/actors/player_config.gd" id="1_m7hmn"]
+
+[resource]
+script = ExtResource("1_m7hmn")

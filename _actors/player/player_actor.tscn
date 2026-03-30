@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://bkrsmu66f51l2"]
+
+[ext_resource type="Script" uid="uid://dxywtjgb71k7h" path="res://_actors/player/player_actor.gd" id="1_1c6is"]
+[ext_resource type="Resource" uid="uid://bi60lq3cmvyr1" path="res://_data/configs/actors/player_config.tres" id="2_2dc85"]
+[ext_resource type="Script" uid="uid://bwphwkyewqlos" path="res://_actors/player/player_input_adapter.gd" id="3_f0vq1"]
+[ext_resource type="Script" uid="uid://0gd0620p41m0" path="res://_actors/base/topdown_motor.gd" id="4_jj66y"]
+[ext_resource type="Script" uid="uid://cgcl05v50ow8l" path="res://_actors/player/player_traits_manager.gd" id="5_2175e"]
+[ext_resource type="Texture2D" uid="uid://8xe6vdnuyehx" path="res://icon.svg" id="6_16yt1"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6r56h"]
+size = Vector2(72, 62)
+
+[node name="CharacterBody2D" type="CharacterBody2D" unique_id=1937764253 groups=["player"]]
+script = ExtResource("1_1c6is")
+config = ExtResource("2_2dc85")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1344522566]
+shape = SubResource("RectangleShape2D_6r56h")
+
+[node name="LogicRoot" type="Node" parent="." unique_id=1447386000]
+
+[node name="PlayerInputAdapter" type="Node" parent="LogicRoot" unique_id=910130251]
+script = ExtResource("3_f0vq1")
+
+[node name="TopdownMotor" type="Node" parent="LogicRoot" unique_id=53215404]
+script = ExtResource("4_jj66y")
+
+[node name="PlayerTraitsManager" type="Node" parent="LogicRoot" unique_id=936228886]
+script = ExtResource("5_2175e")
+
+[node name="VisualRoot" type="Node2D" parent="." unique_id=23859906]
+
+[node name="FacingPivot" type="Node2D" parent="VisualRoot" unique_id=759729747]
+
+[node name="HurtboxAnchor" type="Marker2D" parent="." unique_id=887159203]
+
+[node name="HitboxAnchor" type="Marker2D" parent="." unique_id=2115234633]
+
+[node name="CameraAnchor" type="Marker2D" parent="." unique_id=1765093776]
+
+[node name="Camera2D" type="Camera2D" parent="CameraAnchor" unique_id=901331049]
+process_callback = 0
+
+[node name="Icon" type="Sprite2D" parent="." unique_id=1547405766]
+scale = Vector2(0.34375, 0.3203125)
+texture = ExtResource("6_16yt1")
